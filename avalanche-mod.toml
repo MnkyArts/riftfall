@@ -1,20 +1,17 @@
-# The listing on projavalanche.com/mods: what the browser shows that the package cannot say.
-# Title, authors, type, version and what the mod contains come from package/resource.toml.
-# Rules: https://projavalanche.com/mods/publish/
-
 format = 1
-summary = "Say in one line what your mod does. Elise's board in neon stripes is the template's example."
-categories = ["cosmetic"]
+summary = "Race or freeride down 5.3 km of broken glacier. Jump three crevasses or grind the red rails across."
+categories = ["competitive", "fun"]
 
 [gallery]
-icon = "media/icon.png"
-images = []
-# images = [
-#   { file = "media/mount-eddie.jpg", caption = "On Mount Eddie at dusk" },
-# ]
-
-[links]
-# issues = "https://github.com/you/your-mod/issues"   # default: this repository's issues
-# discord = "https://discord.gg/your-invite"
-# donate = "https://ko-fi.com/you"
-# wiki = "https://github.com/you/your-mod/wiki"
+icon = "media/icon.jpg"
+images = [
+  { file = "media/rift.png", caption = "In the air over the second crevasse" },
+  { file = "media/start.png", caption = "The start gate above the glacier" },
+  { file = "media/first-cut.png", caption = "The first red X marks the break in the centre line" },
+  { file = "media/switch.png", caption = "Switching to the right shelf" },
+  { file = "media/takeoff.png", caption = "The first ramp and its alternative rail" },
+  { file = "media/grind.png", caption = "Grinding across the first gap" },
+  { file = "media/crossing.png", caption = "Crossing 02: rail on the left, jump on the right" },
+  { file = "media/last-gap.png", caption = "The narrow landing above the outpost" },
+  { file = "media/outpost.png", caption = "The last descent into the polar outpost" },
+]

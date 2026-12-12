@@ -1,21 +1,37 @@
+<img src="media/icon.jpg" width="148" align="right" alt="Riftfall cover art">
+
 # Riftfall
 
-Say here what your mod does, in a few sentences, for players. This file is your mod's page on
-[projavalanche.com/mods](https://projavalanche.com/mods/): a page with about 100 words or a gallery picture also
-appears in search engines.
+**Expert · Race & Freeride · 5.3 km · 4,318 m vertical**
 
-Right now it holds the template's example: Elise's first board painted with neon green stripes.
+The first turn puts you on a shelf of ice. A few seconds later, the shelf ends. Cut back across the glacier and look for the next pair of arrows.
+
+Riftfall is a standalone drop for Project Avalanche with **three gap jumps, three grind lines and 38 checkpoints**. Up to ten riders can start together.
+
+![A rider clears the second crevasse above the red grind rail](media/rift.png)
 
 ## Install
 
-1. Download `riftfall-<version>.zip` from the [latest release](https://github.com/MnkyArts/riftfall/releases/latest).
-2. In the Project Avalanche launcher, open **CONTENT**, then **Mods**, and choose **Install .zip…**.
-3. Start the game. The mod is switched on and loads at the start.
+1. **[Download riftfall-1.1.1.zip](https://github.com/MnkyArts/riftfall/releases/download/v1.1.1/riftfall-1.1.1.zip)**. Leave it zipped.
+2. In the Project Avalanche launcher, open **Content → Mods → Install .zip…** and select the file. Replace your earlier Riftfall build if prompted.
+3. Enable the map, start the game and choose **Maps → Riftfall → Race** or **Freeride**.
 
-## What it changes
+Riftfall installs alongside Entrop. Neither map requires the other.
 
-- Replaces the texture of Elise's first board.
+## Read the ice
 
-## Licence
+**Double arrows** point to the surviving snow. A **red X** means the middle drops out. When the arrows point both ways, pick a side before you reach the split.
 
-MIT, see [LICENSE](LICENSE). Questions and bugs: [open an issue](https://github.com/MnkyArts/riftfall/issues).
+| Crossing | Snow jump | Red rail |
+| --- | --- | --- |
+| 01 | Left | Right |
+| 02 | Right | Left |
+| 03 | Left | Right |
+
+Line up with the pipe before the red X, or head between the lime takeoff signs. The last landing is only about ten metres wide. Get the board straight before you leave the lip.
+
+![A boardslide over the first crevasse](media/grind.png)
+
+[Start](media/start.png) · [First cut](media/first-cut.png) · [Switchback](media/switch.png) · [Takeoff](media/takeoff.png) · [Crossing 02](media/crossing.png) · [Last gap](media/last-gap.png) · [Outpost](media/outpost.png)
+
+**Server map ID:** `riftfall:map/riftfall` · [Report a problem](https://github.com/MnkyArts/riftfall/issues) · [MIT licence](LICENSE)

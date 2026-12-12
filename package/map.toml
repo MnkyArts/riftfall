@@ -1,0 +1,6 @@
+[map]
+title = "Riftfall"
+scene = "maps/riftfall.glb"
+modes = ["race", "freeride"]
+lighting = "ssx:lighting/day_sunny_lighting"
+intro = "spawn"

@@ -1,0 +1,8 @@
+# Riftfall 1.1.1 · Expert
+
+Race the glacier to the polar outpost or scout it in Freeride. The ridge drops 4,318 m in about 5.3 km. The old centre line is gone.
+
+- **Double arrows** point to the surviving snow. Set your edge as soon as you see them. At a **red X** the centre drops out. If the arrows split, pick either side.
+- **Red stakes** are the edge, not a fence. Start left at the first cut, then cross to the right as the ledge opens up.
+- **01 / 02 / 03** are gap jumps. Take the snow on the left, right, then left. Or line up with the red pipe on the opposite side before the red X. The pipe feeds back into the snow beyond the gap.
+- Land between the lime poles. The last shelf is only about 10 m wide: aim a little left of the ramp centre and keep the board straight in the air.
