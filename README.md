@@ -4,7 +4,7 @@
 
 **Expert · Race & Freeride · 5.3 km · 4,318 m vertical · 10 start slots**
 
-[Download riftfall-1.2.1.zip](https://github.com/MnkyArts/riftfall/releases/download/v1.2.1/riftfall-1.2.1.zip) · [Install](#install) · [Read the ice](#read-the-ice)
+[Download riftfall-1.2.2.zip](https://github.com/MnkyArts/riftfall/releases/download/v1.2.2/riftfall-1.2.2.zip) · [Install](#install) · [Read the ice](#read-the-ice)
 
 The first turn puts you on a shelf of ice. A few seconds later, the shelf ends. Cut back across the glacier and look for the next pair of arrows.
 
@@ -16,13 +16,13 @@ Riftfall is a standalone drop for Project Avalanche with **three gap jumps, thre
 
 ## Soundtrack
 
-**Below Zero** plays once on your first Riftfall run each game session, in Race or Freeride. When the song ends, the game's usual audio returns. The track is bundled as 48 kHz stereo Ogg Vorbis.
+**Below Zero** by MnkyArts plays once on your first Riftfall run each game session, in Race or Freeride. When the song ends, the game's usual audio returns. The track is bundled as 48 kHz stereo Ogg Vorbis.
 
-Version 1.2.1 requires Project Avalanche API 2. Allow client scripts for the opener. To skip it, turn off **Play map theme on first ride each session** under **Options → Mods → Riftfall**.
+Version 1.2.2 requires Project Avalanche API 2. Allow client scripts for the opener. To skip it, turn off **Play map theme on first ride each session** under **Options → Mods → Riftfall**.
 
 ## Install
 
-1. **[Download riftfall-1.2.1.zip](https://github.com/MnkyArts/riftfall/releases/download/v1.2.1/riftfall-1.2.1.zip)**. Leave it zipped.
+1. **[Download riftfall-1.2.2.zip](https://github.com/MnkyArts/riftfall/releases/download/v1.2.2/riftfall-1.2.2.zip)**. Leave it zipped.
 2. In the Project Avalanche launcher, open **Content → Mods → Install .zip…** and select the file. Replace your earlier Riftfall build if prompted.
 3. Enable the map, start the game and choose **Maps → Riftfall → Race** or **Freeride**.
 
