@@ -3,7 +3,7 @@ summary = "Race or freeride down 5.3 km of broken glacier. Jump three crevasses 
 categories = ["competitive", "fun"]
 
 [gallery]
-icon = "media/icon.jpg"
+icon = "media/riftfall.png"
 images = [
   { file = "media/rift.png", caption = "In the air over the second crevasse" },
   { file = "media/start.png", caption = "The start gate above the glacier" },

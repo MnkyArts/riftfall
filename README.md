@@ -1,4 +1,4 @@
-<img src="media/icon.jpg" width="148" align="right" alt="Riftfall cover art">
+<img src="media/riftfall.png" width="148" align="right" alt="Riftfall: the glacier rail">
 
 # Riftfall
 
