@@ -1,8 +1,10 @@
-<img src="media/riftfall.png" width="148" align="right" alt="Riftfall: the glacier rail">
-
 # Riftfall
 
-**Expert · Race & Freeride · 5.3 km · 4,318 m vertical**
+[![A red grind rail over a steel-blue glacial crevasse](media/riftfall-cover.png)](media/riftfall.png)
+
+**Expert · Race & Freeride · 5.3 km · 4,318 m vertical · 10 start slots**
+
+[Download riftfall-1.1.2.zip](https://github.com/MnkyArts/riftfall/releases/download/v1.1.2/riftfall-1.1.2.zip) · [Install](#install) · [Read the ice](#read-the-ice)
 
 The first turn puts you on a shelf of ice. A few seconds later, the shelf ends. Cut back across the glacier and look for the next pair of arrows.
 
