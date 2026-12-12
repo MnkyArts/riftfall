@@ -1,4 +1,6 @@
-# Riftfall 1.1.2 · Expert
+# Riftfall 1.2.1 · Expert
+
+**1.2.1 · Map music.** The theme now uses a smaller stereo Ogg Vorbis file. “Below Zero” opens your first Race or Freeride on Riftfall each game session. The usual game audio returns when the song ends. Requires API 2 and client scripts. To skip the opener, turn off **Play map theme on first ride each session** in this map’s mod settings.
 
 Race the glacier to the polar outpost or scout it in Freeride. The ridge drops 4,318 m in about 5.3 km. The old centre line is gone.
 

@@ -2,10 +2,20 @@
 name = "riftfall"
 title = "Riftfall"
 authors = ["MnkyArts"]
-version = "1.1.2"
+version = "1.2.1"
 description = "An expert glacier descent. Switch ledges, split around crevasses and stick three offset landings."
-api = 1
+api = 2
 type = "map"
 
 [add]
 "map/riftfall" = "map.toml"
+"music/theme" = "music.toml"
+
+[scripts]
+client = ["client/opener.luau"]
+
+[settings]
+play_opener = true
+
+[settings.ui]
+play_opener = { kind = "toggle", label = "Play map theme on first ride each session" }
