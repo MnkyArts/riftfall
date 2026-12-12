@@ -10,9 +10,11 @@ Riftfall is a standalone drop for Project Avalanche with **three gap jumps, thre
 
 ![A rider clears the second crevasse above the red grind rail](media/rift.png)
 
+**1.1.2 · Wingsuits and collisions.** The timing gates now cover straight glides across bends and extend above the summit. Fly over the finish arch or ride through it. Added solid collision shapes for ice spires, rock fins, wreckage, outpost buildings and rigid signs.
+
 ## Install
 
-1. **[Download riftfall-1.1.1.zip](https://github.com/MnkyArts/riftfall/releases/download/v1.1.1/riftfall-1.1.1.zip)**. Leave it zipped.
+1. **[Download riftfall-1.1.2.zip](https://github.com/MnkyArts/riftfall/releases/download/v1.1.2/riftfall-1.1.2.zip)**. Leave it zipped.
 2. In the Project Avalanche launcher, open **Content → Mods → Install .zip…** and select the file. Replace your earlier Riftfall build if prompted.
 3. Enable the map, start the game and choose **Maps → Riftfall → Race** or **Freeride**.
 
