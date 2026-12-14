@@ -1,0 +1,3 @@
+model = "riftfall:model/course_00"
+lod_thresholds = [0.7871738, 0.4937189, 0.0]
+collision = "none"
